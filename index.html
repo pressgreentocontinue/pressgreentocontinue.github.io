@@ -1,49 +1,24 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Press Green to Continue</title>
-<meta name="description" content="A novel by KAI. In 2029 a programmer merges his last piece of code, and nobody reviews it. Read Chapter 1 free.">
+<meta name="description" content="A novel by KAI. In 2029 a programmer merges his last piece of code, and nobody reviews it. Read the whole book free.">
 <meta property="og:title" content="Press Green to Continue">
-<meta property="og:description" content="A novel by KAI. Read Chapter 1 free.">
+<meta property="og:description" content="A novel by KAI. In 2029 a programmer merges his last piece of code, and nobody reviews it. Read the whole book free.">
 <meta property="og:type" content="book">
 <meta property="og:url" content="https://pressgreentocontinue.github.io/">
 <meta property="og:image" content="https://pressgreentocontinue.github.io/tower.jpg">
-<meta name="claude:search" content="Free first chapter of the novel Press Green to Continue, about a programmer in San Jose in 2029 whose work is taken over by AI. A single long page to read, opening with a painted office tower at night with one lit window, then the full text of Chapter 1 and a preview of Chapter 2. Also: book sample, web novel, science fiction chapter.">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#f7f9fb,#0f1b2b);--ink:light-dark(#15202e,#dde6ee);--soft:light-dark(#4d6075,#93a9bd);--line:light-dark(#c5d1dc,#2c415a);--night:#132238}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.68 Literata,Georgia,serif;overflow-x:clip}
-a:focus-visible{outline:3px solid #ffffff;outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap"><link rel="stylesheet" href="style.css">
 </head><body>
-<style>
-header{background:var(--night);color:#eef4f8;display:grid}
-header img{display:block;width:100%;height:min(54vh,480px);object-fit:cover;object-position:50% 40%}
-header div{padding:26px max(20px,5vw) 34px}
-h1{font-size:clamp(38px,9.5vw,60px);line-height:1.05;font-weight:500;margin:0 0 12px;letter-spacing:-.01em;text-wrap:balance}
-header p{margin:0;color:#b9cbdb;font-size:17px;line-height:1.55;max-width:34em}
-header p+p{margin-top:10px}
-header a{display:inline-block;margin-top:22px;padding:14px 28px;background:#3ecf6b;color:#06230f;text-decoration:none;font-weight:600;font-size:18px;border-radius:999px;box-shadow:0 5px 0 #1f8a43}
-@media(min-width:760px){header{grid-template-columns:minmax(0,1fr) minmax(0,.82fr);min-height:min(82vh,680px)}header img{order:2;height:100%;max-height:82vh}header div{align-self:center;padding-left:max(6vw,32px);padding-right:5vw}}
-</style>
 <header>
 <img src="tower.jpg" width="1080" height="1920" alt="Painting of a dark office tower at night with a single window still lit">
 <div><h1>Press Green to Continue</h1>
 <p>A novel by KAI. In 2029 a programmer merges his last piece of code, and nobody reviews it. What happens to his family takes more than a hundred years.</p>
-<p>Chapter 1 is free to read here, about 8 minutes.</p>
-<a href="#chapter-1">Press green to continue</a></div>
+<p>The whole book is free to read here. Eleven chapters, about an hour.</p>
+<a class="go" href="#chapter-1">Press green to continue</a>
+<a class="all" href="#chapters">See all chapters</a></div>
 </header>
-<style>
-article{max-width:35em;margin:0 auto;padding:clamp(40px,7vw,84px) 20px clamp(36px,6vw,64px)}
-h2{font-size:clamp(28px,6vw,38px);line-height:1.15;font-weight:500;margin:0 0 6px;text-wrap:balance;scroll-margin-top:24px}
-.place{color:var(--soft);font-style:italic;font-size:17px;margin:0 0 34px}
-article p{margin:0 0 1.05em;hyphens:manual}
-article hr{border:0;margin:2.3em auto;width:72px;height:14px;background:linear-gradient(var(--soft),var(--soft)) 0/14px 14px no-repeat,linear-gradient(var(--soft),var(--soft)) 50%/14px 14px no-repeat,linear-gradient(#f0a93a,#f0a93a) 100%/14px 14px no-repeat}
-</style>
 <article>
-<h2 id="chapter-1">Chapter 1: The Last Pull Request</h2><p class="place">San Jose, California. 2029.</p>
+<h2 class="ch" id="chapter-1">Chapter 1: The Last Pull Request</h2><p class="place">San Jose, California. 2029.</p>
 <p>Marcus Reyes merged his last pull request at 4:12 on a Tuesday afternoon, and nobody reviewed it.</p>
 <p>That was the first strange thing. For eleven years at Lattice Financial, every line he wrote had passed under at least two pairs of human eyes. Priya would leave her small, sharp comments. Danny would add a thumbs-up and a joke about variable names. Somebody on the platform team would grumble about test coverage. Code was a conversation. It had always been a conversation.</p>
 <p>This time the answer came back in nine seconds. <em>Approved by Forge. 0 issues. 3 optional improvements applied automatically.</em></p>
@@ -121,16 +96,13 @@ article hr{border:0;margin:2.3em auto;width:72px;height:14px;background:linear-g
 <p>“Forge didn’t need to feel code,” he said. “It just needed to be better.”</p>
 <p>Leah turned the brochure face down. Then, as if she could not help it, she turned it over again and began to read.</p>
 </article>
-<style>
-footer{background:var(--night);color:#eef4f8;padding:clamp(40px,7vw,80px) 20px}
-footer div{max-width:35em;margin:0 auto}
-footer h2{margin-bottom:16px}footer p{margin:0 0 1em;color:#cfdce7}footer .go{display:inline-block;margin-top:10px;padding:14px 26px;background:#3ecf6b;color:#06230f;text-decoration:none;font-weight:600;font-size:17px;border-radius:999px;box-shadow:0 5px 0 #1f8a43}footer .q{color:#fff;font-size:clamp(21px,4.6vw,26px);line-height:1.45;margin-bottom:.8em}
-</style>
 <footer><div>
 <h2>Next: Chapter 2, The Cascade</h2>
 <p class="q">“What if they do,” said Nia, “and somebody’s bleeding, and everybody just <em>stands</em> there?”</p>
-<p>Leah is the best surgeon in the building. Then the machine saves her patient in forty seconds while she stands there with her hands in the air.</p>
-<p>Chapter 2 is coming soon. Follow Fables From Tomorrow on TikTok and you’ll see it when it’s out.</p>
-<a class="go" href="https://www.tiktok.com/@fablesfromtomorrow">Follow @fablesfromtomorrow</a>
+<p>San Jose, California. 2033. About 5 minutes.</p>
+<a class="go" href="chapter-2.html">Press green to continue</a>
+<h3 id="chapters">All chapters</h3>
+<ol><li><b aria-current="page"><i>1</i><span>The Last Pull Request</span></b></li><li><a href="chapter-2.html"><i>2</i><span>The Cascade</span></a></li><li><a href="chapter-3.html"><i>3</i><span>Who Buys the Bread</span></a></li><li><a href="chapter-4.html"><i>4</i><span>The Final Class</span></a></li><li><a href="chapter-5.html"><i>5</i><span>Human in the Loop</span></a></li><li><a href="chapter-6.html"><i>6</i><span>The Dark Week</span></a></li><li><a href="chapter-7.html"><i>7</i><span>The Stewardship Accords</span></a></li><li><a href="chapter-8.html"><i>8</i><span>The Keepers</span></a></li><li><a href="chapter-9.html"><i>9</i><span>First, Do No Harm</span></a></li><li><a href="chapter-10.html"><i>10</i><span>The Custodianship</span></a></li><li><a href="chapter-11.html"><i>11</i><span>The Steward’s Library</span></a></li></ol>
+<p class="follow">New stories on TikTok: <a href="https://www.tiktok.com/@fablesfromtomorrow">@fablesfromtomorrow</a></p>
 </div></footer>
 </body></html>
